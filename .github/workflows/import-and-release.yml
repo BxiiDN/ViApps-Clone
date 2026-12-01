@@ -1,0 +1,72 @@
+name: Import verified source and publish alpha
+on:
+  push:
+    branches: [main]
+    paths: [source-upload.zip]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Import reviewed source and signed artifact
+        run: |
+          python3 - <<'PY'
+          import os, pathlib, zipfile
+          release = pathlib.Path(os.environ['RUNNER_TEMP']) / 'viapps-release'
+          release.mkdir()
+          with zipfile.ZipFile('source-upload.zip') as z:
+              for info in z.infolist():
+                  p = pathlib.PurePosixPath(info.filename)
+                  if p.is_absolute() or '..' in p.parts or len(p.parts) < 2:
+                      raise ValueError('Unsafe archive path')
+                  if p.parts[0] == 'source':
+                      relative = pathlib.Path(*p.parts[1:])
+                      if relative.parts[0] in ('.git', '.github'):
+                          raise ValueError('Workflow and git metadata cannot be imported')
+                      target = relative
+                  elif p.parts[0] == 'release' and len(p.parts) == 2:
+                      target = release / p.name
+                  else:
+                      raise ValueError('Unexpected archive entry')
+                  if info.is_dir():
+                      continue
+                  target.parent.mkdir(parents=True, exist_ok=True)
+                  target.write_bytes(z.read(info))
+          PY
+          chmod +x gradlew
+          rm source-upload.zip
+      - run: sdkmanager 'platforms;android-37.0' 'build-tools;36.0.0'
+      - name: Build and validate source
+        run: ./gradlew :core:test :app:lintDebug :app:assembleDebug :app:assembleDebugAndroidTest :fixture:assembleDebug
+      - name: Verify signed alpha
+        run: |
+          python3 scripts/check_release.py v0.1.0-alpha01
+          cd "$RUNNER_TEMP/viapps-release"
+          sha256sum -c SHA256SUMS
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose --print-certs ViApps-Clone-v0.1.0-alpha01.apk
+      - name: Commit source and publish prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          git commit -m 'Import tested ViApps Clone alpha source and evidence'
+          git push origin HEAD:main
+          gh release create v0.1.0-alpha01 --target "$(git rev-parse HEAD)" --prerelease --title 'ViApps Clone 0.1.0-alpha01' --notes-file docs/RELEASE_NOTES.md "$RUNNER_TEMP/viapps-release/ViApps-Clone-v0.1.0-alpha01.apk" "$RUNNER_TEMP/viapps-release/SHA256SUMS" docs/COMPATIBILITY.md
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: import-validation
+          path: |
+            core/build/test-results/
+            app/build/reports/
