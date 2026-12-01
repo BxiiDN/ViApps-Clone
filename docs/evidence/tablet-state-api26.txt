@@ -1,0 +1,1 @@
+    mResumedActivity: ActivityRecord{25d21c2 u10 id.viapps.clone/.MainActivity t1000011}

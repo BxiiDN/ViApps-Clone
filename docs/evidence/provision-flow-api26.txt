@@ -1,0 +1,10 @@
+[('ViApps Test Notes', '', '[24,57][273,98]'), ('PERSONAL-ACCOUNT-ALPHA', '', '[32,184][688,252]'), ('SAVE', '', '[32,252][688,324]')]
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="note">PERSONAL-ACCOUNT-ALPHA</string>
+</map>
+Performing Streamed Install
+Success
+Starting: Intent { cmp=id.viapps.clone/.MainActivity }
+[('Create clone space', '', '[102,482][410,531]'), ('Android will ask to create a work profile. Your personal apps stay in the personal profile. This app manages only its own work profile. If another work profile exists, keep it and use its existing manager.', '', '[66,555][654,674]'), ('Cancel', '', '[385,695][485,767]'), ('Continue', '', '[497,695][618,767]')]
+[('', 'By using a work profile, you can separate work data from personal data', '[51,36][669,667]'), ('Change the way you work', '', '[51,576][669,625]'), ("You're about to create a work profile that'll be managed and monitored by your organization. Terms will apply.", '', '[36,697][684,759]'), ('View terms', 'Read terms', '[289,759][430,788]'), ('ACCEPT & CONTINUE', '', '[204,836][516,890]'), ('CLOSE', '', '[204,914][516,968]')]

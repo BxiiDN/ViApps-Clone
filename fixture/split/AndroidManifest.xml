@@ -1,0 +1,1 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="id.viapps.fixture" split="config.en" android:versionCode="1"><uses-sdk android:minSdkVersion="26" android:targetSdkVersion="37"/><application android:hasCode="false"/></manifest>

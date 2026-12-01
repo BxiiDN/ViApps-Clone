@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=ViApps Clone, O=ViApps Clone, C=ID
+Signer #1 certificate SHA-256 digest: 761341154622c5ea869b4802778a25d685e846833fc70eaa5d9df3afc25e400e
+Signer #1 certificate SHA-1 digest: 77d98a5b03592e76e541a69488be6469ecede6c6
+Signer #1 certificate MD5 digest: 596b41fec71b5ebdbf63953857367a7b
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 2b8d384289145996bb907f137cda4c8bcdb9b96a57a6505561e0a0f6dcf330c9
+Signer #1 public key SHA-1 digest: 008fe7012b8f74ed1b75651a2f9d3c633bdfe86a
+Signer #1 public key MD5 digest: da0dc8075cb956d8f9141addc2a9bb6f

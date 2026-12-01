@@ -1,0 +1,7 @@
+ViApps Clone
+Copyright 2026 ViApps Clone contributors
+
+Licensed under the Apache License, Version 2.0.
+Includes AndroidX, Material Components and Gson dependencies licensed by their respective authors under Apache-2.0. See docs/DEPENDENCIES.md.
+
+Shelter and BlackBox are evaluated references, not bundled dependencies. ViApps is not affiliated with InfiniteClone, Google, Xiaomi or those projects.

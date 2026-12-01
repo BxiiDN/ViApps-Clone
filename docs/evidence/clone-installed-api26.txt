@@ -1,0 +1,2 @@
+package:/data/app/id.viapps.fixture-W8hJUXeEXczIIT0kZJWSzA==/base.apk
+package:/data/app/id.viapps.fixture-W8hJUXeEXczIIT0kZJWSzA==/split_config.en.apk

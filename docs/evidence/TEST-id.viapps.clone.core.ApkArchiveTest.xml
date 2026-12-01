@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="id.viapps.clone.core.ApkArchiveTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-01T01:53:28.376Z" hostname="f1d1fa09c8b2" time="0.036">
+  <properties/>
+  <testcase name="rejectsEmptyArchive" classname="id.viapps.clone.core.ApkArchiveTest" time="0.013"/>
+  <testcase name="rejectsWindowsPaths" classname="id.viapps.clone.core.ApkArchiveTest" time="0.001"/>
+  <testcase name="passesStandaloneApkUnmodified" classname="id.viapps.clone.core.ApkArchiveTest" time="0.0"/>
+  <testcase name="selectsUniversalBundletoolApk" classname="id.viapps.clone.core.ApkArchiveTest" time="0.005"/>
+  <testcase name="rejectsAbsolutePaths" classname="id.viapps.clone.core.ApkArchiveTest" time="0.001"/>
+  <testcase name="rejectsTruncatedZip" classname="id.viapps.clone.core.ApkArchiveTest" time="0.001"/>
+  <testcase name="rejectsZipBombAndRemovesPartialFiles" classname="id.viapps.clone.core.ApkArchiveTest" time="0.004"/>
+  <testcase name="refusesDirtyStagingDirectory" classname="id.viapps.clone.core.ApkArchiveTest" time="0.001"/>
+  <testcase name="rejectsObbRatherThanLoseGameData" classname="id.viapps.clone.core.ApkArchiveTest" time="0.001"/>
+  <testcase name="extractsSplitSetWithoutUsingEntryNames" classname="id.viapps.clone.core.ApkArchiveTest" time="0.003"/>
+  <testcase name="rejectsAmbiguousBundletoolVariants" classname="id.viapps.clone.core.ApkArchiveTest" time="0.0"/>
+  <testcase name="rejectsTraversal" classname="id.viapps.clone.core.ApkArchiveTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

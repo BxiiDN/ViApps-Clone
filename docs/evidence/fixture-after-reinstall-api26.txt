@@ -1,0 +1,74 @@
+Activity Resolver Table:
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        65d3a98 id.viapps.fixture/.NoteActivity filter c2a9e2c
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+
+Key Set Manager:
+  [id.viapps.fixture]
+      Signing KeySets: 5
+
+Packages:
+  Package [id.viapps.fixture] (d913598):
+    userId=10067
+    pkg=Package{71c72f1 id.viapps.fixture}
+    codePath=/data/app/id.viapps.fixture-3TIPBCdNKzwjwmTLJNAskg==
+    resourcePath=/data/app/id.viapps.fixture-3TIPBCdNKzwjwmTLJNAskg==
+    legacyNativeLibraryDir=/data/app/id.viapps.fixture-3TIPBCdNKzwjwmTLJNAskg==/lib
+    primaryCpuAbi=null
+    secondaryCpuAbi=null
+    versionCode=1 minSdk=26 targetSdk=37
+    versionName=1.0
+    splits=[base, config.en]
+    apkSigningVersion=2
+    applicationInfo=ApplicationInfo{9888ed6 id.viapps.fixture}
+    flags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ]
+    dataDir=/data/user/0/id.viapps.fixture
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    timeStamp=2026-12-01 10:22:08
+    firstInstallTime=2026-12-01 09:51:47
+    lastUpdateTime=2026-12-01 10:22:45
+    installerPackageName=id.viapps.clone
+    signatures=PackageSignatures{d42ac57 [f6bb3269]}
+    installPermissionsFixed=true installStatus=1
+    pkgFlags=[ DEBUGGABLE HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    User 0: ceDataInode=98995 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false
+      runtime permissions:
+    User 10: ceDataInode=232523 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false
+      lastDisabledCaller: id.viapps.clone
+      runtime permissions:
+
+Package Changes:
+  Sequence number=57
+  User 0:
+    seq=0, package=com.android.sdksetup
+    seq=5, package=com.android.messaging
+    seq=6, package=com.android.settings
+    seq=7, package=com.android.calendar
+    seq=8, package=com.android.camera2
+    seq=17, package=com.android.email
+    seq=18, package=com.android.gallery3d
+    seq=19, package=com.android.inputmethod.latin
+    seq=24, package=id.viapps.clone.test
+    seq=27, package=com.android.managedprovisioning
+    seq=37, package=id.viapps.clone
+    seq=56, package=id.viapps.fixture
+  User 10:
+    seq=37, package=id.viapps.clone
+    seq=54, package=com.android.settings
+    seq=56, package=id.viapps.fixture
+
+
+Dexopt state:
+  [id.viapps.fixture]
+    Instruction Set: x86_64
+      path: /data/app/id.viapps.fixture-3TIPBCdNKzwjwmTLJNAskg==/base.apk
+      status: /data/app/id.viapps.fixture-3TIPBCdNKzwjwmTLJNAskg==/oat/x86_64/base.odex[status=kOatUpToDate, compilation
+      _filter=quicken]
+
+
+Compiler stats:
+  [id.viapps.fixture]
+     base.apk - 2469

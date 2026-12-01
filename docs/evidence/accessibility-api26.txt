@@ -1,0 +1,25 @@
+--------- beginning of crash
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: FATAL EXCEPTION: main
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: Process: id.viapps.clone, PID: 4344
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: java.lang.SecurityException: getPackageUid: Neither user 1010068 nor current process has android.permission.INTERACT_ACROSS_USERS.
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:1943)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.os.Parcel.readException(Parcel.java:1889)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.view.accessibility.IAccessibilityManager$Stub$Proxy.addAccessibilityInteractionConnection(IAccessibilityManager.java:349)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.view.accessibility.AccessibilityManager.addAccessibilityInteractionConnection(AccessibilityManager.java:846)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.view.ViewRootImpl$AccessibilityInteractionConnectionManager.ensureConnection(ViewRootImpl.java:7708)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.view.ViewRootImpl$AccessibilityInteractionConnectionManager.onAccessibilityStateChanged(ViewRootImpl.java:7689)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.view.accessibility.AccessibilityManager.lambda$-android_view_accessibility_AccessibilityManager_36358(AccessibilityManager.java:1008)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.view.accessibility.-$Lambda$T3m_l9_RA18vCOcakSWp1lZCy5g$1.$m$0(Unknown Source:6)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.view.accessibility.-$Lambda$T3m_l9_RA18vCOcakSWp1lZCy5g$1.run(Unknown Source:0)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:789)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:98)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:164)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:6541)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at com.android.internal.os.Zygote$MethodAndArgsCaller.run(Zygote.java:240)
+12-01 10:08:22.822  4344  4344 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:767)
+12-01 10:08:21.611  1584  1744 E TaskPersister: File error accessing recents directory (directory doesn't exist?).
+12-01 10:08:22.847  1584  2169 W ActivityManager:   Force finishing activity id.viapps.clone/.MainActivity
+12-01 10:08:22.874  1584  2169 W ActivityManager:   Force finishing activity id.viapps.fixture/.NoteActivity
+12-01 10:08:23.038  1584  1623 W zygote64: Long monitor contention with owner Binder:1584_A (2169) at void com.android.server.am.AppErrors.crashApplicationInner(com.android.server.am.ProcessRecord, android.app.ApplicationErrorReport$CrashInfo, int, int)(AppErrors.java:347) waiters=0 in void com.android.server.am.TaskChangeNotificationController$MainHandler.handleMessage(android.os.Message) for 191ms
+12-01 10:08:23.056  1584  1624 W Looper  : Dispatch took 159ms on android.ui, h=Handler (com.android.server.am.ActivityManagerService$UiHandler) {e73e9fc} cb=null msg=31

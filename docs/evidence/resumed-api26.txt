@@ -1,0 +1,4 @@
+    User 0: ceDataInode=98995 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false
+    User 10: ceDataInode=232523 installed=true hidden=false suspended=false stopped=false notLaunched=false enabled=0 instant=false
+  User 0:
+  User 10:

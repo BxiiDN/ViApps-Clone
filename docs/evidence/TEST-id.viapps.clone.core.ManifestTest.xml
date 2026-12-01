@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="id.viapps.clone.core.ManifestTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-12-01T01:53:28.462Z" hostname="f1d1fa09c8b2" time="0.069">
+  <properties/>
+  <testcase name="validatesBaseAndSplits" classname="id.viapps.clone.core.ManifestTest" time="0.001"/>
+  <testcase name="fuzzDoesNotEscapeAsUncheckedException" classname="id.viapps.clone.core.ManifestTest" time="0.031"/>
+  <testcase name="rejectsMissingBase" classname="id.viapps.clone.core.ManifestTest" time="0.001"/>
+  <testcase name="rejectsDuplicateBase" classname="id.viapps.clone.core.ManifestTest" time="0.0"/>
+  <testcase name="rejectsAllTruncations" classname="id.viapps.clone.core.ManifestTest" time="0.001"/>
+  <testcase name="readsBinaryRootManifest" classname="id.viapps.clone.core.ManifestTest" time="0.0"/>
+  <testcase name="rejectsMixedPackages" classname="id.viapps.clone.core.ManifestTest" time="0.001"/>
+  <testcase name="mutatedManifestNeverCrashesParser" classname="id.viapps.clone.core.ManifestTest" time="0.032"/>
+  <testcase name="rejectsInvalidStringIndex" classname="id.viapps.clone.core.ManifestTest" time="0.0"/>
+  <testcase name="rejectsDuplicateSplit" classname="id.viapps.clone.core.ManifestTest" time="0.001"/>
+  <testcase name="rejectsMixedVersions" classname="id.viapps.clone.core.ManifestTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

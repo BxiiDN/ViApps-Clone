@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
+ <uses-feature android:name="android.software.managed_users" android:required="false"/>
+ <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+ <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES"/>
+ <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" tools:ignore="QueryAllPackagesPermission"/>
+ <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS" tools:ignore="ProtectedPermissions"/>
+ <application android:theme="@style/Theme.ViApps" android:label="@string/app_name" android:icon="@drawable/ic_logo" android:allowBackup="false" android:dataExtractionRules="@xml/data_extraction_rules" android:supportsRtl="true" android:resizeableActivity="true">
+  <activity android:name=".MainActivity" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+  <activity android:name=".ImportActivity" android:exported="true">
+   <intent-filter><action android:name="id.viapps.clone.IMPORT"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="application/zip"/></intent-filter>
+  </activity>
+  <activity android:name=".InstallResultActivity" android:exported="false"/>
+  <activity android:name=".ProvisionActivity" android:exported="true" android:permission="android.permission.BIND_DEVICE_ADMIN">
+   <intent-filter><action android:name="android.app.action.GET_PROVISIONING_MODE"/><action android:name="android.app.action.ADMIN_POLICY_COMPLIANCE"/><action android:name="android.app.action.PROVISIONING_SUCCESSFUL"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+  </activity>
+  <receiver android:name=".ProfileAdmin" android:exported="true" android:permission="android.permission.BIND_DEVICE_ADMIN"><meta-data android:name="android.app.device_admin" android:resource="@xml/device_admin"/><intent-filter><action android:name="android.app.action.DEVICE_ADMIN_ENABLED"/><action android:name="android.app.action.PROFILE_PROVISIONING_COMPLETE"/></intent-filter></receiver>
+  <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.files" android:exported="false" android:grantUriPermissions="true"><meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths"/></provider>
+ </application>
+</manifest>

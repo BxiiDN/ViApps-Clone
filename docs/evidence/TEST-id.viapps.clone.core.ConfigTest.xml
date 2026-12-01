@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="id.viapps.clone.core.ConfigTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-12-01T01:53:28.415Z" hostname="f1d1fa09c8b2" time="0.045">
+  <properties/>
+  <testcase name="rejectsExcessiveNesting" classname="id.viapps.clone.core.ConfigTest" time="0.006"/>
+  <testcase name="rejectsTooLongName" classname="id.viapps.clone.core.ConfigTest" time="0.031"/>
+  <testcase name="rejectsInvalidPackage" classname="id.viapps.clone.core.ConfigTest" time="0.002"/>
+  <testcase name="rejectsNewSchema" classname="id.viapps.clone.core.ConfigTest" time="0.0"/>
+  <testcase name="rejectsOversizedImport" classname="id.viapps.clone.core.ConfigTest" time="0.003"/>
+  <testcase name="rejectsInvalidPreference" classname="id.viapps.clone.core.ConfigTest" time="0.001"/>
+  <testcase name="rejectsNull" classname="id.viapps.clone.core.ConfigTest" time="0.0"/>
+  <testcase name="roundTripsIndependentNames" classname="id.viapps.clone.core.ConfigTest" time="0.001"/>
+  <testcase name="exportsNoPrivateCredentials" classname="id.viapps.clone.core.ConfigTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
